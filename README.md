@@ -5,7 +5,7 @@ This is the backend application for **CollabStudy**, a real-time collaborative s
 
 🔗 **Live Server:** [Render Deployment](https://render.com/)
 
-🔗 **Frontend Repository:** [Add Frontend Repository Link](https://github.com/Arunima2304/collab-backend)
+🔗 **Frontend Repository:** [Frontend Repository Link](https://github.com/Arunima2304/collab-frontend)
 
 ---
 
