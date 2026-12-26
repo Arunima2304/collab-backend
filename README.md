@@ -3,7 +3,8 @@
 
 This is the backend application for **CollabStudy**, a real-time collaborative study platform. It manages user authentication, PDF file uploads, document sessions, and real-time synchronization between users through WebSockets.
 
-🔗 **Live Server:** [Render Deployment](https://render.com/)
+🔗 **Live Server:** [Link](https://collab-frontend-git-main-arunimachakrabortys-projects.vercel.app)
+)
 
 🔗 **Frontend Repository:** [Frontend Repository Link](https://github.com/Arunima2304/collab-frontend)
 
@@ -259,7 +260,6 @@ CollabStudy-Backend/
 └── README.md
 ```
 
-*Note: Update this structure to match the actual repository directories and filenames.*
 
 ---
 
@@ -283,10 +283,6 @@ CollabStudy-Backend/
 # ⚡ CollabStudy - Backend Server
 
 This is the backend application for **CollabStudy**, a real-time collaborative study platform. It manages user authentication, PDF file uploads, document sessions, and real-time synchronization between users through WebSockets.
-
-🔗 **Live Server:** [Render Deployment](https://render.com/)
-
-🔗 **Frontend Repository:** [Add Frontend Repository Link](#)
 
 ---
 
@@ -540,7 +536,6 @@ CollabStudy-Backend/
 └── README.md
 ```
 
-*Note: Update this structure to match the actual repository directories and filenames.*
 
 ---
 
@@ -562,7 +557,8 @@ CollabStudy-Backend/
 
 🔗 **Frontend Repository:** [Frontend Repository](https://github.com/Arunima2304/collab-frontend)
 
-🔗 **Live Server:** [Render Deployment](https://render.com/)
+🔗 **Live Server:** [Link](https://collab-frontend-git-main-arunimachakrabortys-projects.vercel.app)
+)
 
 ---
 )
