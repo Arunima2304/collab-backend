@@ -4,7 +4,7 @@
 This is the backend application for **CollabStudy**, a real-time collaborative study platform. It manages user authentication, PDF file uploads, document sessions, and real-time synchronization between users through WebSockets.
 
 🔗 **Live Server:** [Link](https://collab-frontend-git-main-arunimachakrabortys-projects.vercel.app)
-)
+
 
 🔗 **Frontend Repository:** [Frontend Repository Link](https://github.com/Arunima2304/collab-frontend)
 
